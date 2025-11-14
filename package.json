@@ -1,0 +1,18 @@
+{
+  "name": "tstp8-template",
+  "main": "src/game.ts",
+  "exports": {
+    "default": "./out"
+  },
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "tstp8 --watch"
+  },
+  "dependencies": {
+    "tstp8": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}
